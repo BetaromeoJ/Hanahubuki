@@ -58,14 +58,26 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 /* 2026-12-02 Photo selection: tools and natural portrait */
 .artdetails{background:#fff8ef}.artdetailsGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.artdetailsGrid figure{margin:0;background:white;border:1px solid var(--line);overflow:hidden}.artdetailsGrid img{width:100%;aspect-ratio:1/1;object-fit:cover}.artdetailsGrid figcaption{font-size:13px;line-height:1.7;padding:16px 16px 20px;color:var(--muted);text-align:center}.anotherface{background:#fffaf3}.anotherfaceGrid{display:grid;grid-template-columns:.82fr 1.18fr;gap:8%;align-items:center}.anotherfacePhoto{max-width:410px;margin:auto;width:100%}.anotherfacePhoto img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center 30%}.anotherfaceText p{font-size:15px;line-height:2.25}.anotherfaceText .button{margin-top:18px}.anotherfaceText .sectionTitle{color:var(--deep)}
 @media(max-width:720px){.artdetailsGrid{grid-template-columns:1fr 1fr;gap:10px}.artdetailsGrid figure:last-child{grid-column:1/-1;max-width:70%;justify-self:center}.artdetailsGrid figcaption{font-size:11px;padding:10px}.anotherfaceGrid{grid-template-columns:1fr;gap:30px}.anotherfacePhoto{max-width:340px}.anotherfaceText{text-align:center}.anotherfaceText p{font-size:14px}}
+
+/* v0.8.1: three clearly differentiated contact choices */
+.contact .contactOptions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1010px;margin:30px auto 0;text-align:left}
+.contact .contactOption{background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.contact .contactOption.line{border-color:var(--red);border-width:2px}
+.contact .contactOption h3{font-size:17px;margin:0;font-weight:700;line-height:1.5}
+.contact .contactOption p{font-size:13px;line-height:1.75;margin:0;color:var(--muted);text-align:left}
+.contact .contactOption .button{width:100%;margin-top:auto;min-height:49px;text-align:center;letter-spacing:.01em;padding:12px 7px;font-size:12px}
+.contact .contactOption .contactValue{font-size:13px;font-weight:700;overflow-wrap:anywhere}
+.contact .contactOption .contactNote{font-size:12px;color:var(--muted)}
+.contact .contactAfter{font-size:12px;line-height:1.8;color:var(--muted);margin:20px auto 0}
+@media(max-width:760px){.contact .contactOptions{grid-template-columns:1fr;max-width:430px;gap:12px;margin-top:24px}.contact .contactOption{padding:20px}.contact .contactOption .button{font-size:13px}.contact .contactOption p{font-size:13px}}
 </style>
 </head>
 <body>
-<div class="review"><b>デザイン確認用 · v0.8</b>　宮田さんのご確認後に正式版へ更新します</div>
+<div class="review"><b>デザイン確認用 · v0.8.1</b>　宮田さんのご確認後に正式版へ更新します</div>
 <header class="sitehead"><div class="headin">
 <a aria-label="花ふぶき一座 ホームに戻る" class="brand" href="#top"><img alt="花ふぶき一座の桜の家紋" src="assets/IMG_6557.PNG"/><span><strong>宮崎花ふぶき一座</strong><small>MIYAZAKI HANAHUBUKI ICHIZA</small></span></a>
 <button aria-controls="nav" aria-expanded="false" aria-label="メニューを開く" class="menu" id="menu" type="button">☰</button>
-<nav aria-label="メインメニュー" class="nav" id="nav"><a href="#heart">一座の想い</a><a href="#activity">活動の姿</a><a href="#profile">座長について</a><a href="history.html">歩みと実績</a><a href="#dream">仲間とのご縁</a><a href="#media">つながる</a><a class="navcta" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">出演・お仕事のご相談（公式LINE）</a></nav>
+<nav aria-label="メインメニュー" class="nav" id="nav"><a href="#heart">一座の想い</a><a href="#activity">活動の姿</a><a href="#profile">座長について</a><a href="history.html">歩みと実績</a><a href="#dream">仲間とのご縁</a><a href="#media">つながる</a><a class="navcta" href="#contact">出演・お仕事のご相談</a></nav>
 </div></header>
 <main id="top">
 <section aria-label="花ふぶき一座へようこそ" class="hero">
@@ -111,9 +123,13 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 <a class="media" href="https://www.youtube.com/@hanahubukiichiza" rel="noopener noreferrer" target="_blank"><span class="sym">▷</span><strong>YouTube</strong><small>ちんどんの音色とパフォーマンス</small><span class="arrow">見る ↗</span></a>
 <a class="media" href="http://hanahubukiichiza.miyachan.cc/" rel="noopener noreferrer" target="_blank"><span class="sym">✎</span><strong>みやちゃんブログ</strong><small>大切に綴ってきた日々の記録</small><span class="arrow">読む ↗</span></a>
 </div></div></section>
-<section class="section contact" id="contact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">笑顔のご縁を、</span><span class="titleLine">ここから。</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝・司会などのお仕事のご相談は、公式LINEで承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div class="contactLinks"><a class="button primary" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">公式LINEで仕事を相談する ↗</a><a class="button secondary" href="https://www.instagram.com/chin_don_wakachan/" rel="noopener noreferrer" target="_blank">活動をInstagramで見る ↗</a></div><p class="caution">※ LINEアプリまたはブラウザが開きます。友だち追加後、メッセージをお送りください。</p></div></section>
+<section class="section contact" id="contact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">出演・お仕事のご相談</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝、司会・講演などのお仕事のご相談を承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div class="contactOptions" aria-label="お問い合わせ方法を選ぶ">
+<article class="contactOption line"><h3>公式LINE</h3><p>出演・お仕事のご相談におすすめです。友だち追加後、メッセージをお送りください。</p><a class="button primary" href="https://line.me/R/ti/p/@847zpexy" target="_blank" rel="noopener noreferrer" aria-label="宮崎花ふぶき一座の公式LINEを開く">公式LINEで相談する ↗</a><span class="contactNote">メッセージは24時間送信可能</span></article>
+<article class="contactOption"><h3>メール</h3><p>日時や企画内容など、文章で詳しく伝えたい方はこちら。</p><span class="contactValue">hanachindon7@gmail.com</span><a class="button secondary" href="mailto:hanachindon7@gmail.com?subject=%E3%80%90HP%E3%81%8B%E3%82%89%E3%80%91%E5%87%BA%E6%BC%94%E3%83%BB%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" aria-label="宮崎花ふぶき一座宛てのメールを作成する">メールで相談する ↗</a><span class="contactNote">メールは24時間送信可能</span></article>
+<article class="contactOption"><h3>電話</h3><p>お電話でのご相談はこちら。受付時間をご確認ください。</p><span class="contactValue">090-8573-1430</span><a class="button secondary" href="tel:09085731430" aria-label="宮崎花ふぶき一座へ電話する 090-8573-1430">電話で相談する ↗</a><span class="contactNote">受付：月曜日〜金曜日 9:00〜17:00</span></article>
+</div><p class="contactAfter">※ LINE・メールは24時間メッセージを送信できますが、24時間対応ではありません。返信は順次行います。<br/>※ 電話受付時間外は、LINEまたはメールをご利用ください。</p></div></section>
 </main>
-<footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。<br/>ちんどんの音が響けば、まちに笑顔の花が咲く。</p><p class="copy">© 宮崎花ふぶき一座 · v0.8 デザイン確認用</p></footer>
+<footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。<br/>ちんどんの音が響けば、まちに笑顔の花が咲く。</p><p class="copy">© 宮崎花ふぶき一座 · v0.8.1 デザイン確認用</p></footer>
 <script>
 const b=document.getElementById('menu'),n=document.getElementById('nav');
 b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');b.textContent=open?'×':'☰'});

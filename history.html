@@ -60,11 +60,23 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 
 /* 2026-12-02: natural portrait in beyond-stage section */
 .beyondPhoto{max-width:450px;margin:0 auto 54px;text-align:center}.beyondPhoto img{width:100%;max-height:620px;object-fit:cover;object-position:center 35%;aspect-ratio:2/3}.beyondPhoto p{font-size:13px;color:var(--muted);line-height:1.8;margin:12px auto 0}
+
+/* v0.8.1: three clearly differentiated contact choices */
+.contact .contactOptions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1010px;margin:30px auto 0;text-align:left}
+.contact .contactOption{background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.contact .contactOption.line{border-color:var(--red);border-width:2px}
+.contact .contactOption h3{font-size:17px;margin:0;font-weight:700;line-height:1.5}
+.contact .contactOption p{font-size:13px;line-height:1.75;margin:0;color:var(--muted);text-align:left}
+.contact .contactOption .button{width:100%;margin-top:auto;min-height:49px;text-align:center;letter-spacing:.01em;padding:12px 7px;font-size:12px}
+.contact .contactOption .contactValue{font-size:13px;font-weight:700;overflow-wrap:anywhere}
+.contact .contactOption .contactNote{font-size:12px;color:var(--muted)}
+.contact .contactAfter{font-size:12px;line-height:1.8;color:var(--muted);margin:20px auto 0}
+@media(max-width:760px){.contact .contactOptions{grid-template-columns:1fr;max-width:430px;gap:12px;margin-top:24px}.contact .contactOption{padding:20px}.contact .contactOption .button{font-size:13px}.contact .contactOption p{font-size:13px}}
 </style></head>
-<body><div class="review"><b>デザイン確認用 · v0.8</b>　経歴・実績の記述は正式公開前に本人確認を行います</div>
+<body><div class="review"><b>デザイン確認用 · v0.8.1</b>　経歴・実績の記述は正式公開前に本人確認を行います</div>
 <header class="sitehead"><div class="headin"><a aria-label="トップページに戻る" class="brand" href="index.html"><img alt="花ふぶき一座の桜の家紋" src="assets/IMG_6557.PNG"/><span><strong>宮崎花ふぶき一座</strong><small>MIYAZAKI HANAHUBUKI ICHIZA</small></span></a>
 <button aria-controls="nav" aria-expanded="false" aria-label="メニューを開く" class="menu" id="menu" type="button">☰</button>
-<nav aria-label="メインメニュー" class="nav" id="nav"><a href="index.html#heart">一座の想い</a><a href="index.html#activity">活動の姿</a><a href="index.html#profile">座長について</a><a aria-current="page" href="history.html">歩みと実績</a><a href="index.html#dream">仲間とのご縁</a><a href="index.html#media">つながる</a><a class="navcta" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">出演・お仕事のご相談（公式LINE）</a></nav></div></header>
+<nav aria-label="メインメニュー" class="nav" id="nav"><a href="index.html#heart">一座の想い</a><a href="index.html#activity">活動の姿</a><a href="index.html#profile">座長について</a><a aria-current="page" href="history.html">歩みと実績</a><a href="index.html#dream">仲間とのご縁</a><a href="index.html#media">つながる</a><a class="navcta" href="#historyContact">出演・お仕事のご相談</a></nav></div></header>
 <main>
 <section class="historyHero"><div class="en">THE ART &amp; THE JOURNEY</div><h1><span>笑顔の向こうに、</span><span>磨き続けた芸がある。</span></h1><div class="under"></div><p>一瞬の出会いを笑顔に変えるために。<br/>プロのちんどん芸、司会・ラジオ、教育・地域活動。<br/>宮田若奈が人と人をつなぎ続けてきた歩み。</p></section>
 <section class="historySection"><div class="inner histIntro"><div class="en">OUR ROOTS</div><h2 class="sectionTitle"><span class="titleLine">笑顔のために、</span><span class="titleLine">本物の芸を。</span></h2><p>ちんどんは、まちに音を届け、人々の関心を呼び、広告を伝えてきた仕事です。</p><p>宮田若奈が目指してきたのは、ただ賑やかなだけではない、芸を磨いたプロのちんどん屋。師匠や先輩から学び、ときに厳しい言葉を受けながらも、一人で活動を続け、学びに投資してきました。</p><p class="emphasis">笑顔の背景には、<br/>積み重ねてきた学びがある。</p><p>宮田さんが語るその言葉には、技術と仕事に対する誇りがあります。</p></div><img alt="ちんどん太鼓とともに写る宮田若奈さんの撮影ポートレート" class="histImg" loading="lazy" src="assets/24986.jpg"/></section>
@@ -88,5 +100,9 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 <article class="lifeStory"><div class="en">LOCAL AMBASSADOR</div><h3>愛する地域の、<br/>魅力を伝える。</h3><p>「みやこんじょ大使」第一号、「都農町ふるさと大使」、「都農神社広報大使」としても活動していると伺っています。</p><p>芸能の枠を越えて地域を応援し、出会った人々の笑顔につなげていきたい。その思いは、さまざまな活動に通じています。</p></article>
 </div><p class="verify">上記の資格・役職・活動年数は、2026年11月26日に宮田若奈さんからお知らせいただいた内容をもとにした確認用原稿です。正式な名称・期間・掲載可否はご本人と照合後に確定します。</p></div></section>
 <section class="historyCTA"><div class="en">THE NEXT CHAPTER</div><h2><span class="titleLine">ともに学び、</span><span class="titleLine">笑顔をつなぐ未来へ。</span></h2><p>これからは、志をともにする仲間と学び、稽古を重ねながら、プロとして続いていくちんどん屋をつくりたい。お客様も、働く仲間も笑顔でいられる未来を目指して。</p><a class="button" href="index.html#dream">仲間とのご縁について ↗</a><br/><a class="backLink" href="index.html">トップページに戻る</a></section>
-<section class="section contact" id="historyContact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle">出演・お仕事のご相談は公式LINEへ。</h2><p>ちんどんの出演、催しや広告宣伝、司会などのご相談を承ります。内容が決まっていなくても、お気軽にご連絡ください。</p><a class="button primary" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">公式LINEで相談する ↗</a></div></section></main><footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。</p><p class="copy">© 宮崎花ふぶき一座 · v0.8 デザイン確認用</p></footer>
+<section class="section contact" id="historyContact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">出演・お仕事のご相談</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝、司会・講演などのお仕事のご相談を承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div class="contactOptions" aria-label="お問い合わせ方法を選ぶ">
+<article class="contactOption line"><h3>公式LINE</h3><p>出演・お仕事のご相談におすすめです。友だち追加後、メッセージをお送りください。</p><a class="button primary" href="https://line.me/R/ti/p/@847zpexy" target="_blank" rel="noopener noreferrer" aria-label="宮崎花ふぶき一座の公式LINEを開く">公式LINEで相談する ↗</a><span class="contactNote">メッセージは24時間送信可能</span></article>
+<article class="contactOption"><h3>メール</h3><p>日時や企画内容など、文章で詳しく伝えたい方はこちら。</p><span class="contactValue">hanachindon7@gmail.com</span><a class="button secondary" href="mailto:hanachindon7@gmail.com?subject=%E3%80%90HP%E3%81%8B%E3%82%89%E3%80%91%E5%87%BA%E6%BC%94%E3%83%BB%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" aria-label="宮崎花ふぶき一座宛てのメールを作成する">メールで相談する ↗</a><span class="contactNote">メールは24時間送信可能</span></article>
+<article class="contactOption"><h3>電話</h3><p>お電話でのご相談はこちら。受付時間をご確認ください。</p><span class="contactValue">090-8573-1430</span><a class="button secondary" href="tel:09085731430" aria-label="宮崎花ふぶき一座へ電話する 090-8573-1430">電話で相談する ↗</a><span class="contactNote">受付：月曜日〜金曜日 9:00〜17:00</span></article>
+</div><p class="contactAfter">※ LINE・メールは24時間メッセージを送信できますが、24時間対応ではありません。返信は順次行います。<br/>※ 電話受付時間外は、LINEまたはメールをご利用ください。</p></div></section></main><footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。</p><p class="copy">© 宮崎花ふぶき一座 · v0.8.1 デザイン確認用</p></footer>
 <script>const b=document.getElementById('menu'),n=document.getElementById('nav');b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');b.textContent=open?'×':'☰'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','メニューを開く');b.textContent='☰'}));</script></body></html>
