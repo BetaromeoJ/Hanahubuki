@@ -1,12 +1,23 @@
-# 宮崎花ふぶき一座｜写真差し替え版（2026-11-30）
+# 宮崎花ふぶき一座｜HPデザイン確認版 v0.8
 
-既存のv0.7相当のHTML構成を維持しています。トップ画像は変更せず、座長紹介・活動・歩み実績の写真のみ入れ替えました。
+更新日：2026年12月2日
 
-## 手順
-1. ZIPを展開
-2. GitHub Desktopの `Hanahubuki` のフォルダを開く
-3. この中の `index.html`、`history.html`、`assets/` をリポジトリ直下にコピー・上書き（元の他のファイルは削除しない）
-4. GitHub Desktopで差分を確認し、Commit → Push origin
-5. PC・スマートフォンで写真とリンクを確認
+## この版について
+v0.7を基に、追加撮影素材を用いた人物紹介・芸の道具紹介を反映した**確認用**バージョンです。
+公式LINEへの導線や既存の写真・ページ構成は維持しています。
 
-レビュー段階の文面・noindex設定は引き継いでいるため、正式公開の準備は別途必要です。
+## GitHub Desktopでの更新
+1. このZIPを展開します。
+2. GitHub Desktopで `BetaromeoJ/Hanahubuki` を開き、`Show in Finder` を選びます。
+3. ZIP内の `index.html`、`history.html`、`assets/`、必要なMarkdownファイルをリポジトリ直下にコピーします。既存ファイルは削除しないでください。
+4. 変更点を確認し、`Review v0.8: new portrait and craftsmanship photos` などのメッセージでCommitし、`Push origin` します。
+5. PC・スマートフォンの両方で表示とリンクを確認してください。
+
+## 確認用URL
+- トップ：https://betaromeoj.github.io/Hanahubuki/
+- 歩み・実績：https://betaromeoj.github.io/Hanahubuki/history.html
+
+## 注意
+- GitHub Pagesはリポジトリが公開されている場合、確認用でも閲覧できる状態です。`noindex` は非公開化ではありません。
+- 写真のWeb利用・トリミングの許諾、経歴や受賞歴、問い合わせ先は正式公開前に確認します。
+- 今回は実サイトへのPushは実施していません。

@@ -54,10 +54,14 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 .legacy{background:#f1e7dc}.legacyWrap{display:grid;grid-template-columns:1.04fr .96fr;gap:7%;align-items:center}.legacyCopy{text-align:center}.legacyCopy .sectionTitle{color:var(--deep);margin:18px auto 24px}.legacyCopy p{font-size:15px;line-height:2.3;max-width:560px;margin:16px auto}.legacyCopy .button{margin-top:18px}.legacyImage{aspect-ratio:4/3;overflow:hidden;border-radius:2px}.legacyImage img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
 @media(max-width:970px){.nav{gap:12px}.nav a{font-size:10px}.headin{gap:12px}}
 @media(max-width:720px){.legacyWrap{grid-template-columns:1fr;gap:32px}.legacyCopy p{font-size:14px}.legacyImage{aspect-ratio:1.25}.nav a{font-size:13px}}
+
+/* 2026-12-02 Photo selection: tools and natural portrait */
+.artdetails{background:#fff8ef}.artdetailsGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.artdetailsGrid figure{margin:0;background:white;border:1px solid var(--line);overflow:hidden}.artdetailsGrid img{width:100%;aspect-ratio:1/1;object-fit:cover}.artdetailsGrid figcaption{font-size:13px;line-height:1.7;padding:16px 16px 20px;color:var(--muted);text-align:center}.anotherface{background:#fffaf3}.anotherfaceGrid{display:grid;grid-template-columns:.82fr 1.18fr;gap:8%;align-items:center}.anotherfacePhoto{max-width:410px;margin:auto;width:100%}.anotherfacePhoto img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center 30%}.anotherfaceText p{font-size:15px;line-height:2.25}.anotherfaceText .button{margin-top:18px}.anotherfaceText .sectionTitle{color:var(--deep)}
+@media(max-width:720px){.artdetailsGrid{grid-template-columns:1fr 1fr;gap:10px}.artdetailsGrid figure:last-child{grid-column:1/-1;max-width:70%;justify-self:center}.artdetailsGrid figcaption{font-size:11px;padding:10px}.anotherfaceGrid{grid-template-columns:1fr;gap:30px}.anotherfacePhoto{max-width:340px}.anotherfaceText{text-align:center}.anotherfaceText p{font-size:14px}}
 </style>
 </head>
 <body>
-<div class="review"><b>デザイン確認用 · v0.7</b>　宮田さんのご確認後に正式版へ更新します</div>
+<div class="review"><b>デザイン確認用 · v0.8</b>　宮田さんのご確認後に正式版へ更新します</div>
 <header class="sitehead"><div class="headin">
 <a aria-label="花ふぶき一座 ホームに戻る" class="brand" href="#top"><img alt="花ふぶき一座の桜の家紋" src="assets/IMG_6557.PNG"/><span><strong>宮崎花ふぶき一座</strong><small>MIYAZAKI HANAHUBUKI ICHIZA</small></span></a>
 <button aria-controls="nav" aria-expanded="false" aria-label="メニューを開く" class="menu" id="menu" type="button">☰</button>
@@ -83,12 +87,24 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 <figure><img alt="会場の客席近くでお客様と交流する宮田若奈さん" loading="lazy" src="assets/24979.jpg"/><figcaption>音を待つ時間</figcaption></figure>
 </div></div></section>
 <section class="section portrait" id="profile"><div class="inner profilegrid"><div class="profilepic"><img alt="伝統的なちんどん衣装で太鼓を持ち、笑顔を見せる宮田若奈さん" loading="lazy" src="assets/24958.jpg"/><div class="label">座長 · 宮田若奈</div></div><div><div class="en">THE PERSON BEHIND THE MUSIC</div><h3>宮田 若奈 <small>／ 座長</small></h3><p>人と出会い、笑顔を交わす。そのひとときを何よりの喜びとして、ちんどんの芸を届けています。</p><p>日本の伝統を大切にしながら、地域の皆さんにとって身近な存在でありたい。そんな想いを胸に、一つひとつの出会いに向き合っています。</p><p class="note">プロのちんどん芸を磨き続ける一方、20代から司会の仕事に携わり、ラジオ、子育て支援、地域活動にも取り組んできました。<br/>その歩みと、大切にしてきた思いをご紹介しています。<br/><a href="history.html">歩み・実績のページへ ↗</a></p></div></div></section>
+<section class="section artdetails" id="artdetails" aria-labelledby="artdetails-title">
+<div class="inner"><div class="sectionHead"><div class="en">BEHIND THE PERFORMANCE</div>
+<h2 class="sectionTitle" id="artdetails-title"><span class="titleLine">笑顔の舞台を、</span><span class="titleLine">支える道具たち。</span></h2>
+<div class="under"></div><p class="lead">音を届ける楽器、舞台を彩る獅子頭や扇。<br>ひとつひとつにも、芸の世界が息づいています。</p></div>
+<div class="artdetailsGrid">
+<figure><img src="assets/IMG_6710.JPG" alt="ちんどん太鼓を正面から捉えた写真" loading="lazy"><figcaption>まちへ音を届ける、ちんどん太鼓</figcaption></figure>
+<figure><img src="assets/IMG_6694.JPG" alt="赤い獅子頭の細部を捉えた写真" loading="lazy"><figcaption>舞台を彩る、獅子頭</figcaption></figure>
+<figure><img src="assets/IMG_6701.JPG" alt="色鮮やかな二本の扇を並べた写真" loading="lazy"><figcaption>動きを美しく見せる、扇</figcaption></figure>
+</div></div></section>
 <section aria-labelledby="legacy-title" class="section legacy" id="legacy"><div class="inner legacyWrap">
 <div class="legacyCopy"><div class="en">THE ART &amp; THE JOURNEY</div><h2 class="sectionTitle" id="legacy-title"><span class="titleLine">笑顔の向こうに、</span><span class="titleLine">磨き続けた芸がある。</span></h2>
 <p>人を笑顔にすること。そのために、プロとして芸を学び、磨き続けてきました。</p><p>全国大会への挑戦、合気道や書道を通した学び、受け継いできた教え。そして、これからともに歩む仲間への想い。花ふぶき一座の歩みをご紹介します。</p>
 <a class="button primary" href="history.html">一座の歩み・実績を見る ↗</a></div>
 <div class="legacyImage"><img alt="笑顔で語りかける宮田若奈さん" loading="lazy" src="assets/IMG_6564.webp"/></div>
 </div></section>
+<section class="section anotherface" aria-labelledby="anotherface-title">
+<div class="inner anotherfaceGrid"><div class="anotherfacePhoto"><img src="assets/IMG_6712.JPG" alt="銀杏並木の下で白い洋装をまとい、自然な表情を見せる宮田若奈さん" loading="lazy"></div>
+<div class="anotherfaceText"><div class="en">BEYOND THE STAGE</div><h2 class="sectionTitle" id="anotherface-title"><span class="titleLine">舞台の外でも、</span><span class="titleLine">人と人をつなぐ。</span></h2><p>ちんどんの舞台のほかにも、司会、ラジオ、子どもたちや地域と関わる活動を続けてきた宮田若奈。</p><p>衣装を離れた自然な表情からも、その人柄を感じていただけたら嬉しいです。</p><a href="history.html#beyond" class="button secondary">もう一つの歩みを見る ↗</a></div></div></section>
 <section class="section dream" id="dream"><div class="inner"><div><div class="en">SHARING THE DREAM</div><h2><span class="titleLine">笑顔をつなぐ、</span><span class="titleLine">夢をともに。</span></h2><p>私たちが出会いたいのは、同じように人の笑顔を大切にしたいと思ってくださる方。</p><p>芸を磨く人も、応援してくださる人も。新しいご縁から、次の夢が広がっていくことを願っています。</p><a class="button" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">出演・ご縁のご相談（公式LINE） ↗</a></div><div class="dreamPhoto"><img alt="笑顔で手を振る花ふぶき一座の演者たち" loading="lazy" src="assets/IMG_6563.webp"/></div></div></section>
 <section class="section connections" id="media"><div class="inner"><div class="sectionHead"><div class="en">STAY CONNECTED</div><h2 class="sectionTitle"><span class="titleLine">あなたと、</span><span class="titleLine">つながる場所。</span></h2><div class="under"></div><p class="lead">日々の笑顔、演奏の音、言葉で綴る想い。<br/>それぞれの場所から、花ふぶき一座の世界をお届けします。</p></div><div class="mediaGrid"><a class="media" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank"><span class="sym">LINE</span><strong>公式LINE</strong><small>出演・イベント・お仕事のご相談はこちら</small><span class="arrow">相談する ↗</span></a>
 <a class="media" href="https://www.instagram.com/chin_don_wakachan/" rel="noopener noreferrer" target="_blank"><span class="sym">✿</span><strong>Instagram</strong><small>日々の活動と、出会った笑顔</small><span class="arrow">見る ↗</span></a>
@@ -97,7 +113,7 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 </div></div></section>
 <section class="section contact" id="contact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">笑顔のご縁を、</span><span class="titleLine">ここから。</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝・司会などのお仕事のご相談は、公式LINEで承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div class="contactLinks"><a class="button primary" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">公式LINEで仕事を相談する ↗</a><a class="button secondary" href="https://www.instagram.com/chin_don_wakachan/" rel="noopener noreferrer" target="_blank">活動をInstagramで見る ↗</a></div><p class="caution">※ LINEアプリまたはブラウザが開きます。友だち追加後、メッセージをお送りください。</p></div></section>
 </main>
-<footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。<br/>ちんどんの音が響けば、まちに笑顔の花が咲く。</p><p class="copy">© 宮崎花ふぶき一座 · v0.7 デザイン確認用</p></footer>
+<footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。<br/>ちんどんの音が響けば、まちに笑顔の花が咲く。</p><p class="copy">© 宮崎花ふぶき一座 · v0.8 デザイン確認用</p></footer>
 <script>
 const b=document.getElementById('menu'),n=document.getElementById('nav');
 b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');b.textContent=open?'×':'☰'});
