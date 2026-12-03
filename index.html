@@ -70,10 +70,62 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 .contact .contactOption .contactNote{font-size:12px;color:var(--muted)}
 .contact .contactAfter{font-size:12px;line-height:1.8;color:var(--muted);margin:20px auto 0}
 @media(max-width:760px){.contact .contactOptions{grid-template-columns:1fr;max-width:430px;gap:12px;margin-top:24px}.contact .contactOption{padding:20px}.contact .contactOption .button{font-size:13px}.contact .contactOption p{font-size:13px}}
+
+/* v0.9 accessibility and clarity pass */
+:root{--muted:#544b47}
+body{font-size:17px;line-height:1.85}
+a:focus-visible,button:focus-visible{outline:3px solid #9b2140;outline-offset:4px}
+.button,.navcta{min-height:54px;display:inline-flex;align-items:center;justify-content:center;line-height:1.5}
+.heroQuick{margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:500px}
+.heroQuick .button{width:100%;padding:14px 12px;text-align:center;font-size:16px;letter-spacing:0}
+.heroQuick .phone{background:var(--deep);color:#fff}
+.heroQuick .lineQuick{background:#fffdf7;border:2px solid var(--red);color:var(--deep)}
+.heroQuickNote{font-size:14px!important;color:var(--muted);line-height:1.6!important;margin-top:9px!important}
+.video-preview{background:#fffaf3}
+.videoPreviewWrap{display:grid;grid-template-columns:1.02fr .98fr;gap:5%;align-items:center}
+.videoStill{position:relative;overflow:hidden;border-radius:12px;background:#efe2d7}
+.videoStill img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center}
+.videoStill:after{content:'▶';position:absolute;inset:auto auto 14px 14px;background:rgba(53,38,41,.8);color:white;border-radius:50%;width:46px;height:46px;display:flex;align-items:center;justify-content:center;font-size:18px;pointer-events:none}
+.videoPreviewText .sectionTitle{font-size:clamp(26px,3vw,37px)}
+.videoPreviewText p{font-size:17px;line-height:1.9}
+.videoStatus{display:inline-block;padding:8px 13px;background:#f3e8df;border-radius:20px;color:#5b4545;font-size:15px;font-weight:700}
+.contactOption p,.contactNote,.contactAfter,.profilegrid p,.heartText p,.dream p,.lead,.media small{font-size:max(16px,1rem);line-height:1.9}
+.contactOption h3{font-size:21px}
+.contactValue{font-size:17px;overflow-wrap:anywhere}
+.contactOption .button{font-size:17px;min-height:56px;padding:15px 18px}
+.artdetails figcaption,.newgallery figcaption,.tile .tileLabel{font-size:16px}
+@media(max-width:720px){
+ body{font-size:18px;line-height:1.85}
+ .section{padding:66px 20px}
+ .heroCopy{padding:30px 21px 52px}
+ .hero h1{font-size:clamp(32px,8.1vw,40px);line-height:1.55}
+ .hero p{font-size:18px;line-height:1.85}
+ .heroQuick{grid-template-columns:1fr;gap:11px}
+ .heroQuick .button{min-height:60px;font-size:18px}
+ .heroQuickNote{font-size:15px!important}
+ .heroButtons{margin-top:20px}
+ .heroButtons .button{font-size:16px;min-height:55px}
+ .sectionTitle{font-size:clamp(27px,7vw,33px);line-height:1.65;letter-spacing:.045em}
+ .eyebrow,.en{font-size:13px;letter-spacing:.12em}
+ .lead,.heartText p,.profilegrid p,.dream p,.media small,.contactOption p,.contactNote,.contactAfter{font-size:17px;line-height:1.9}
+ .heartText .sign{font-size:18px}
+ .videoPreviewWrap{grid-template-columns:1fr;gap:22px}
+ .videoPreviewText{text-align:center}
+ .videoPreviewText p{font-size:17px}
+ .contactOption h3{font-size:22px}
+ .contactValue{font-size:18px}
+ .contactOption .button{font-size:18px;min-height:62px}
+ .media strong{font-size:17px}
+ .media small{font-size:16px}
+ .media{min-height:180px}
+ .newgallery figcaption,.artdetails figcaption,.tile .tileLabel{font-size:16px}
+ .foot p{font-size:15px}
+}
+@media(max-width:360px){.hero h1{font-size:30px}.sectionTitle{font-size:27px}.heroQuick .button{font-size:17px}}
 </style>
 </head>
 <body>
-<div class="review"><b>デザイン確認用 · v0.8.1</b>　宮田さんのご確認後に正式版へ更新します</div>
+<div class="review"><b>デザイン確認用 · v0.9</b>　宮田さんのご確認後に正式版へ更新します</div>
 <header class="sitehead"><div class="headin">
 <a aria-label="花ふぶき一座 ホームに戻る" class="brand" href="#top"><img alt="花ふぶき一座の桜の家紋" src="assets/IMG_6557.PNG"/><span><strong>宮崎花ふぶき一座</strong><small>MIYAZAKI HANAHUBUKI ICHIZA</small></span></a>
 <button aria-controls="nav" aria-expanded="false" aria-label="メニューを開く" class="menu" id="menu" type="button">☰</button>
@@ -81,11 +133,20 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 </div></header>
 <main id="top">
 <section aria-label="花ふぶき一座へようこそ" class="hero">
-<div class="heroCopy"><div class="eyebrow">笑顔に会いに、今日も</div><h1><span class="titleLine">あなたの笑顔に</span><span class="titleLine">あえるしあわせ。</span></h1><div class="line"></div><p>ちんどんの音が響けば、<br/>まちに笑顔の花が咲く。<br/>あなたのそばに、花ふぶき一座。</p><div class="heroButtons"><a class="button primary" href="#heart">私たちの想いを読む　↗</a><a class="button secondary" href="#activity">活動を見る</a><a class="button secondary" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">出演のご相談は公式LINEへ ↗</a></div></div>
+<div class="heroCopy"><div class="eyebrow">笑顔に会いに、今日も</div><h1><span class="titleLine">あなたの笑顔に</span><span class="titleLine">あえるしあわせ。</span></h1><div class="line"></div><p>ちんどんの音が響けば、<br/>まちに笑顔の花が咲く。<br/>あなたのそばに、花ふぶき一座。</p><div class="heroButtons"><a class="button secondary" href="#video-preview">一座の魅力を知る ↓</a><a class="button secondary" href="history.html">歩み・実績を見る ↗</a></div><div aria-label="出演・お仕事の相談" class="heroQuick">
+<a class="button phone" href="tel:09085731430">電話で出演を相談する</a>
+<a class="button lineQuick" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">公式LINEで相談する</a>
+</div><p class="heroQuickNote">お電話は月〜金 9:00〜17:00。メールでのご相談も承ります。</p></div>
 <div class="heroPhoto"><img alt="宮田さんと花ふぶき一座が子どもたちと笑顔で交流する様子" fetchpriority="high" src="assets/IMG_6572.webp"/><div class="heroBadge">地域と、笑顔と、ちんどん。</div></div>
-</section>
-<section class="section heart" id="heart"><div class="inner heartgrid"><div class="heartImage"><img alt="地域の方と手を取り合う宮田さん" loading="lazy" src="assets/IMG_6565.webp"/></div><div class="heartText"><div class="en">OUR HEART</div><h2 class="sectionTitle"><span class="titleLine">一瞬の出会いが、</span><span class="titleLine">私たちの宝物。</span></h2><div aria-hidden="true" class="flowerline">✿</div><p>ちんどんは、音楽を奏でるだけではありません。</p><p>すれ違う人々の心がほっこりあたたかくなり、世代を超えてコミュニケーションがとれることを幸せに感じています。</p><p>地域の皆さんにとって、身近な縁起物でありたい。人を笑顔と元気にする芸を、これからも磨いてまいります。</p><div class="sign">あなたの笑顔にあえるしあわせ。</div></div></div></section>
-<section class="section activity" id="activity"><div class="inner"><div class="sectionHead"><div class="en">OUR MOMENTS</div><h2 class="sectionTitle"><span class="titleLine">笑顔が咲く、</span><span class="titleLine">私たちの舞台。</span></h2><div class="under"></div><p class="lead">まちかどで、舞台で、地域の皆さんと。<br/>音と笑顔を交わした日々の一場面をご紹介します。</p></div><div class="mosaic">
+</section><section aria-labelledby="videoTitle" class="section video-preview" id="video-preview">
+<div class="inner videoPreviewWrap">
+<div class="videoStill"><img alt="客席の間を練り歩きながら演奏する花ふぶき一座の写真" loading="lazy" src="assets/IMG_6569.webp"/></div>
+<div class="videoPreviewText"><div class="en">SEE THE PERFORMANCE</div>
+<h2 class="sectionTitle" id="videoTitle"><span class="titleLine">ちんどんの音と、</span><span class="titleLine">笑顔のひととき。</span></h2>
+<p>一座の演奏や舞台の雰囲気が伝わる動画を準備しています。まずは写真で活動の様子をご覧ください。</p>
+<span class="videoStatus">動画は掲載準備中です</span></div></div></section>
+<section class="section heart" id="heart"><div class="inner heartgrid"><div class="heartImage"><img alt="地域の方と手を取り合う宮田さん" loading="lazy" src="assets/IMG_6565.webp"/></div><div class="heartText"><div class="en">OUR HEART</div><h2 class="sectionTitle"><span class="titleLine">一瞬の出会いが、</span><span class="titleLine">私たちの宝物。</span></h2><div aria-hidden="true" class="flowerline">✿</div><p>ちんどんの音に、思わず笑顔がこぼれる。</p><p>街角や舞台で生まれる、あたたかな出会いを大切にしています。</p><div class="sign">あなたの笑顔にあえるしあわせ。</div></div></div></section>
+<section class="section activity" id="activity"><div class="inner"><div class="sectionHead"><div class="en">OUR MOMENTS</div><h2 class="sectionTitle"><span class="titleLine">笑顔が咲く、</span><span class="titleLine">私たちの舞台。</span></h2><div class="under"></div><p class="lead">街角にも舞台にも、笑顔が咲く。</p></div><div class="mosaic">
 <div class="tile"><img alt="商店街で演奏しながら歩く宮崎花ふぶき一座" loading="lazy" src="assets/24966.jpg"/><div class="tileLabel"><small>TRADITION &amp; COMMUNITY</small>まちとともに</div></div>
 <div class="tile"><img alt="舞台上で演奏する花ふぶき一座のメンバー" loading="lazy" src="assets/24980.jpg"/><div class="tileLabel"><small>LIVE PERFORMANCE</small>客席にも笑顔を</div></div>
 <div class="tile"><img alt="屋外の催しでお客様に語りかける宮田若奈さん" loading="lazy" src="assets/24976.jpg"/><div class="tileLabel"><small>LOCAL STORIES</small>地域のお祭りに</div></div>
@@ -98,15 +159,15 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 <figure><img alt="門松のそばで一座と子どもたちが並ぶ記念写真" loading="lazy" src="assets/IMG_6608.webp"/><figcaption>季節をともに</figcaption></figure>
 <figure><img alt="会場の客席近くでお客様と交流する宮田若奈さん" loading="lazy" src="assets/24979.jpg"/><figcaption>音を待つ時間</figcaption></figure>
 </div></div></section>
-<section class="section portrait" id="profile"><div class="inner profilegrid"><div class="profilepic"><img alt="伝統的なちんどん衣装で太鼓を持ち、笑顔を見せる宮田若奈さん" loading="lazy" src="assets/24958.jpg"/><div class="label">座長 · 宮田若奈</div></div><div><div class="en">THE PERSON BEHIND THE MUSIC</div><h3>宮田 若奈 <small>／ 座長</small></h3><p>人と出会い、笑顔を交わす。そのひとときを何よりの喜びとして、ちんどんの芸を届けています。</p><p>日本の伝統を大切にしながら、地域の皆さんにとって身近な存在でありたい。そんな想いを胸に、一つひとつの出会いに向き合っています。</p><p class="note">プロのちんどん芸を磨き続ける一方、20代から司会の仕事に携わり、ラジオ、子育て支援、地域活動にも取り組んできました。<br/>その歩みと、大切にしてきた思いをご紹介しています。<br/><a href="history.html">歩み・実績のページへ ↗</a></p></div></div></section>
-<section class="section artdetails" id="artdetails" aria-labelledby="artdetails-title">
+<section class="section portrait" id="profile"><div class="inner profilegrid"><div class="profilepic"><img alt="伝統的なちんどん衣装で太鼓を持ち、笑顔を見せる宮田若奈さん" loading="lazy" src="assets/24958.jpg"/><div class="label">座長 · 宮田若奈</div></div><div><div class="en">THE PERSON BEHIND THE MUSIC</div><h3>宮田 若奈 <small>／ 座長</small></h3><p>ちんどんの芸を通して、人と人に笑顔のご縁を届けています。</p><p class="note">プロのちんどん芸を磨き続ける一方、20代から司会の仕事に携わり、ラジオ、子育て支援、地域活動にも取り組んできました。<br/>その歩みと、大切にしてきた思いをご紹介しています。<br/><a href="history.html">歩み・実績のページへ ↗</a></p></div></div></section>
+<section aria-labelledby="artdetails-title" class="section artdetails" id="artdetails">
 <div class="inner"><div class="sectionHead"><div class="en">BEHIND THE PERFORMANCE</div>
 <h2 class="sectionTitle" id="artdetails-title"><span class="titleLine">笑顔の舞台を、</span><span class="titleLine">支える道具たち。</span></h2>
-<div class="under"></div><p class="lead">音を届ける楽器、舞台を彩る獅子頭や扇。<br>ひとつひとつにも、芸の世界が息づいています。</p></div>
+<div class="under"></div><p class="lead">音色を生む楽器、舞台を彩る道具たち。</p></div>
 <div class="artdetailsGrid">
-<figure><img src="assets/IMG_6710.JPG" alt="ちんどん太鼓を正面から捉えた写真" loading="lazy"><figcaption>まちへ音を届ける、ちんどん太鼓</figcaption></figure>
-<figure><img src="assets/IMG_6694.JPG" alt="赤い獅子頭の細部を捉えた写真" loading="lazy"><figcaption>舞台を彩る、獅子頭</figcaption></figure>
-<figure><img src="assets/IMG_6701.JPG" alt="色鮮やかな二本の扇を並べた写真" loading="lazy"><figcaption>動きを美しく見せる、扇</figcaption></figure>
+<figure><img alt="ちんどん太鼓を正面から捉えた写真" loading="lazy" src="assets/IMG_6710.JPG"/><figcaption>まちへ音を届ける、ちんどん太鼓</figcaption></figure>
+<figure><img alt="赤い獅子頭の細部を捉えた写真" loading="lazy" src="assets/IMG_6694.JPG"/><figcaption>舞台を彩る、獅子頭</figcaption></figure>
+<figure><img alt="色鮮やかな二本の扇を並べた写真" loading="lazy" src="assets/IMG_6701.JPG"/><figcaption>動きを美しく見せる、扇</figcaption></figure>
 </div></div></section>
 <section aria-labelledby="legacy-title" class="section legacy" id="legacy"><div class="inner legacyWrap">
 <div class="legacyCopy"><div class="en">THE ART &amp; THE JOURNEY</div><h2 class="sectionTitle" id="legacy-title"><span class="titleLine">笑顔の向こうに、</span><span class="titleLine">磨き続けた芸がある。</span></h2>
@@ -114,22 +175,22 @@ main{overflow:hidden}.section{padding:114px 24px}.inner{max-width:var(--max);mar
 <a class="button primary" href="history.html">一座の歩み・実績を見る ↗</a></div>
 <div class="legacyImage"><img alt="笑顔で語りかける宮田若奈さん" loading="lazy" src="assets/IMG_6564.webp"/></div>
 </div></section>
-<section class="section anotherface" aria-labelledby="anotherface-title">
-<div class="inner anotherfaceGrid"><div class="anotherfacePhoto"><img src="assets/IMG_6712.JPG" alt="銀杏並木の下で白い洋装をまとい、自然な表情を見せる宮田若奈さん" loading="lazy"></div>
-<div class="anotherfaceText"><div class="en">BEYOND THE STAGE</div><h2 class="sectionTitle" id="anotherface-title"><span class="titleLine">舞台の外でも、</span><span class="titleLine">人と人をつなぐ。</span></h2><p>ちんどんの舞台のほかにも、司会、ラジオ、子どもたちや地域と関わる活動を続けてきた宮田若奈。</p><p>衣装を離れた自然な表情からも、その人柄を感じていただけたら嬉しいです。</p><a href="history.html#beyond" class="button secondary">もう一つの歩みを見る ↗</a></div></div></section>
+<section aria-labelledby="anotherface-title" class="section anotherface">
+<div class="inner anotherfaceGrid"><div class="anotherfacePhoto"><img alt="銀杏並木の下で白い洋装をまとい、自然な表情を見せる宮田若奈さん" loading="lazy" src="assets/IMG_6712.JPG"/></div>
+<div class="anotherfaceText"><div class="en">BEYOND THE STAGE</div><h2 class="sectionTitle" id="anotherface-title"><span class="titleLine">舞台の外でも、</span><span class="titleLine">人と人をつなぐ。</span></h2><p>ちんどんの舞台のほかにも、司会、ラジオ、子どもたちや地域と関わる活動を続けてきた宮田若奈。</p><p>衣装を離れた自然な表情からも、その人柄を感じていただけたら嬉しいです。</p><a class="button secondary" href="history.html#beyond">もう一つの歩みを見る ↗</a></div></div></section>
 <section class="section dream" id="dream"><div class="inner"><div><div class="en">SHARING THE DREAM</div><h2><span class="titleLine">笑顔をつなぐ、</span><span class="titleLine">夢をともに。</span></h2><p>私たちが出会いたいのは、同じように人の笑顔を大切にしたいと思ってくださる方。</p><p>芸を磨く人も、応援してくださる人も。新しいご縁から、次の夢が広がっていくことを願っています。</p><a class="button" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">出演・ご縁のご相談（公式LINE） ↗</a></div><div class="dreamPhoto"><img alt="笑顔で手を振る花ふぶき一座の演者たち" loading="lazy" src="assets/IMG_6563.webp"/></div></div></section>
-<section class="section connections" id="media"><div class="inner"><div class="sectionHead"><div class="en">STAY CONNECTED</div><h2 class="sectionTitle"><span class="titleLine">あなたと、</span><span class="titleLine">つながる場所。</span></h2><div class="under"></div><p class="lead">日々の笑顔、演奏の音、言葉で綴る想い。<br/>それぞれの場所から、花ふぶき一座の世界をお届けします。</p></div><div class="mediaGrid"><a class="media" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank"><span class="sym">LINE</span><strong>公式LINE</strong><small>出演・イベント・お仕事のご相談はこちら</small><span class="arrow">相談する ↗</span></a>
+<section class="section connections" id="media"><div class="inner"><div class="sectionHead"><div class="en">STAY CONNECTED</div><h2 class="sectionTitle"><span class="titleLine">あなたと、</span><span class="titleLine">つながる場所。</span></h2><div class="under"></div><p class="lead">日々の笑顔、演奏の音、言葉で綴る想い。<br>それぞれの場所から、花ふぶき一座の世界をお届けします。</br></p></div><div class="mediaGrid"><a class="media" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank"><span class="sym">LINE</span><strong>公式LINE</strong><small>出演・イベント・お仕事のご相談はこちら</small><span class="arrow">相談する ↗</span></a>
 <a class="media" href="https://www.instagram.com/chin_don_wakachan/" rel="noopener noreferrer" target="_blank"><span class="sym">✿</span><strong>Instagram</strong><small>日々の活動と、出会った笑顔</small><span class="arrow">見る ↗</span></a>
 <a class="media" href="https://www.youtube.com/@hanahubukiichiza" rel="noopener noreferrer" target="_blank"><span class="sym">▷</span><strong>YouTube</strong><small>ちんどんの音色とパフォーマンス</small><span class="arrow">見る ↗</span></a>
 <a class="media" href="http://hanahubukiichiza.miyachan.cc/" rel="noopener noreferrer" target="_blank"><span class="sym">✎</span><strong>みやちゃんブログ</strong><small>大切に綴ってきた日々の記録</small><span class="arrow">読む ↗</span></a>
 </div></div></section>
-<section class="section contact" id="contact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">出演・お仕事のご相談</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝、司会・講演などのお仕事のご相談を承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div class="contactOptions" aria-label="お問い合わせ方法を選ぶ">
-<article class="contactOption line"><h3>公式LINE</h3><p>出演・お仕事のご相談におすすめです。友だち追加後、メッセージをお送りください。</p><a class="button primary" href="https://line.me/R/ti/p/@847zpexy" target="_blank" rel="noopener noreferrer" aria-label="宮崎花ふぶき一座の公式LINEを開く">公式LINEで相談する ↗</a><span class="contactNote">メッセージは24時間送信可能</span></article>
-<article class="contactOption"><h3>メール</h3><p>日時や企画内容など、文章で詳しく伝えたい方はこちら。</p><span class="contactValue">hanachindon7@gmail.com</span><a class="button secondary" href="mailto:hanachindon7@gmail.com?subject=%E3%80%90HP%E3%81%8B%E3%82%89%E3%80%91%E5%87%BA%E6%BC%94%E3%83%BB%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" aria-label="宮崎花ふぶき一座宛てのメールを作成する">メールで相談する ↗</a><span class="contactNote">メールは24時間送信可能</span></article>
-<article class="contactOption"><h3>電話</h3><p>お電話でのご相談はこちら。受付時間をご確認ください。</p><span class="contactValue">090-8573-1430</span><a class="button secondary" href="tel:09085731430" aria-label="宮崎花ふぶき一座へ電話する 090-8573-1430">電話で相談する ↗</a><span class="contactNote">受付：月曜日〜金曜日 9:00〜17:00</span></article>
+<section class="section contact" id="contact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">出演・お仕事のご相談</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝、司会・講演などのお仕事のご相談を承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div aria-label="お問い合わせ方法を選ぶ" class="contactOptions">
+<article class="contactOption line"><h3>公式LINE</h3><p>出演・お仕事のご相談におすすめです。友だち追加後、メッセージをお送りください。</p><a aria-label="宮崎花ふぶき一座の公式LINEを開く" class="button primary" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">公式LINEで相談する ↗</a><span class="contactNote">メッセージは24時間送信可能</span></article>
+<article class="contactOption"><h3>メール</h3><p>日時や企画内容など、文章で詳しく伝えたい方はこちら。</p><span class="contactValue">hanachindon7@gmail.com</span><a aria-label="宮崎花ふぶき一座宛てのメールを作成する" class="button secondary" href="mailto:hanachindon7@gmail.com?subject=%E3%80%90HP%E3%81%8B%E3%82%89%E3%80%91%E5%87%BA%E6%BC%94%E3%83%BB%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談する ↗</a><span class="contactNote">メールは24時間送信可能</span></article>
+<article class="contactOption"><h3>電話</h3><p>お電話でのご相談はこちら。受付時間をご確認ください。</p><span class="contactValue">090-8573-1430</span><a aria-label="宮崎花ふぶき一座へ電話する 090-8573-1430" class="button secondary" href="tel:09085731430">電話で相談する ↗</a><span class="contactNote">受付：月曜日〜金曜日 9:00〜17:00</span></article>
 </div><p class="contactAfter">※ LINE・メールは24時間メッセージを送信できますが、24時間対応ではありません。返信は順次行います。<br/>※ 電話受付時間外は、LINEまたはメールをご利用ください。</p></div></section>
 </main>
-<footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。<br/>ちんどんの音が響けば、まちに笑顔の花が咲く。</p><p class="copy">© 宮崎花ふぶき一座 · v0.8.1 デザイン確認用</p></footer>
+<footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"><p>あなたのそばに、花ふぶき一座。<br/>ちんどんの音が響けば、まちに笑顔の花が咲く。</p><p class="copy">© 宮崎花ふぶき一座 · v0.9 デザイン確認用</p></img></footer>
 <script>
 const b=document.getElementById('menu'),n=document.getElementById('nav');
 b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');b.textContent=open?'×':'☰'});

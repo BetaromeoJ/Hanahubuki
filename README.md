@@ -1,26 +1,19 @@
-# 宮崎花ふぶき一座｜HPデザイン確認版 v0.8.1
+# 花ふぶき一座 HP v0.9 確認用（2026年12月3日）
 
-更新日：2026年12月2日
+## v0.8.1からの変更
+- スマートフォンの本文を18px基準に調整。補助文、リンク、ボタンも拡大
+- トップ上部から電話・公式LINEへ進める導線を追加
+- 理念やプロフィールなどのトップの説明を短くし、詳しい歴史は `history.html` に保持
+- 演奏動画の掲載準備枠を追加（動画の実ファイルや音声は未掲載）
+- LINE、メール、電話の窓口、電話受付時間を維持
 
-## この版について
-v0.7を基に、追加撮影素材を用いた人物紹介・芸の道具紹介を反映した**確認用**バージョンです。
-公式LINEへの導線や既存の写真・ページ構成は維持しています。
+## 反映方法
+GitHub Desktopのリポジトリ `Hanahubuki` の直下に、このZIPの中身を上書きしてCommit・Pushしてください。`assets`フォルダの中身を削除しないでください。
+推奨Commitメッセージ：`Review v0.9: readability and contact-first layout`
 
-## GitHub Desktopでの更新
-1. このZIPを展開します。
-2. GitHub Desktopで `BetaromeoJ/Hanahubuki` を開き、`Show in Finder` を選びます。
-3. ZIP内の `index.html`、`history.html`、`assets/`、必要なMarkdownファイルをリポジトリ直下にコピーします。既存ファイルは削除しないでください。
-4. 変更点を確認し、`Review v0.8.1: new portrait and craftsmanship photos` などのメッセージでCommitし、`Push origin` します。
-5. PC・スマートフォンの両方で表示とリンクを確認してください。
-
-## 確認用URL
-- トップ：https://betaromeoj.github.io/Hanahubuki/
-- 歩み・実績：https://betaromeoj.github.io/Hanahubuki/history.html
+## 確認先
+- https://betaromeoj.github.io/Hanahubuki/
+- https://betaromeoj.github.io/Hanahubuki/history.html
 
 ## 注意
-- GitHub Pagesはリポジトリが公開されている場合、確認用でも閲覧できる状態です。`noindex` は非公開化ではありません。
-- 写真のWeb利用・トリミングの許諾、経歴や受賞歴、問い合わせ先は正式公開前に確認します。
-- 今回は実サイトへのPushは実施していません。
-
-## v0.8.1 の追加点
-お問い合わせに公式LINE・メール・電話の3窓口を追加。電話受付は平日9:00〜17:00。LINE・メールは24時間送信可、返信は順次。詳細は QA_CHECKLIST_v0.8.1.md を参照。
+本版は確認用です。GitHub PagesにPushすると誰でも閲覧できます。`noindex`はアクセス制御ではありません。写真・動画の公開権限と内容確認、問い合わせリンクの実機確認が必要です。
