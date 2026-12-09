@@ -124,15 +124,51 @@ a:focus-visible,button:focus-visible{outline:3px solid #9b2140;outline-offset:4p
  .foot p{font-size:15px}
 }
 @media(max-width:360px){.hero h1{font-size:30px}.sectionTitle{font-size:27px}.heroQuick .button{font-size:17px}}
+
+/* v0.9.4: 歩みの年表を読みやすく。全件に同じ可読性改善を適用 */
+#results .milestones{max-width:940px}
+#results .milestone{grid-template-columns:128px minmax(0,1fr);gap:24px;padding:27px 16px;align-items:start}
+#results .milestone .yr{font-size:32px;line-height:1.35;letter-spacing:.025em;font-weight:700;font-variant-numeric:tabular-nums}
+#results .milestone strong{font-size:21px;line-height:1.65;font-weight:700;overflow-wrap:anywhere;margin-bottom:10px}
+#results .milestone p{font-size:18px;line-height:1.85;color:#514841;overflow-wrap:anywhere}
+#results .sectionHead .lead{font-size:18px;line-height:1.85}
+@media(max-width:720px){
+  #results .milestone{display:block;padding:25px 3px 27px;}
+  #results .milestone .yr{display:block;font-size:30px;line-height:1.3;margin:0 0 12px}
+  #results .milestone strong{font-size:20px;line-height:1.7;margin-bottom:9px}
+  #results .milestone p{font-size:18px;line-height:1.85}
+  #results .sectionHead .lead{font-size:18px;line-height:1.8}
+}
+@media(max-width:360px){#results .milestone strong{font-size:19px}}
+
+
+/* v0.9.6 追加ページの共通設計。既存サイトのテイストと可読性を継承 */
+.v095-link{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:15px 24px;margin-top:18px;border:2px solid #922d44;border-radius:999px;color:#922d44;font-weight:700;text-decoration:none;font-size:18px;line-height:1.5;text-align:center;background:#fffdf7}
+.v095-link:hover,.v095-link:focus-visible{background:#f5e3df}
+.v095-about{background:#fffdf7;padding:76px 24px}
+.v095-aboutgrid{max-width:1080px;margin:auto;display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);align-items:center;gap:42px}
+.v095-aboutgrid img{display:block;max-width:100%;height:440px;width:100%;object-fit:cover;border-radius:20px;object-position:center 35%}
+.v095-about h2,.v095-experience h2{font-size:clamp(26px,3vw,36px);line-height:1.5;color:#83263c}
+.v095-about p,.v095-about li,.v095-experience p,.v095-experience li{font-size:18px;line-height:1.85}
+.v095-about ul{padding-left:1.35em}
+.v095-motto{font-weight:700;color:#83263c;margin:18px 0}
+.v095-experience{padding:75px 24px;background:#fffaf2}
+.v095-experience .v095-content{max-width:1000px;margin:auto}
+.v095-experience details{background:#fff;border:1px solid #e6d9ca;border-radius:14px;margin:16px 0;padding:18px 22px}
+.v095-experience summary{font-size:21px;font-weight:700;line-height:1.5;color:#83263c;cursor:pointer;padding:6px 0}
+.v095-experience details p,.v095-experience details li{font-size:18px;line-height:1.85}
+.v095-experience .v095-note{color:#514841}
+.v095-experience ul{padding-left:1.35em}
+@media(max-width:720px){.v095-aboutgrid{grid-template-columns:1fr;gap:24px}.v095-aboutgrid img{height:320px}.v095-about,.v095-experience{padding:60px 20px}.v095-experience summary{font-size:20px}.v095-link{width:100%}}
 </style></head>
-<body><div class="review"><b>デザイン確認用 · v0.9.2</b>　経歴・実績の記述は正式公開前に本人確認を行います</div>
+<body><div class="review"><b>デザイン確認用 · v0.9.4</b>　経歴・実績の記述は正式公開前に本人確認を行います</div>
 <header class="sitehead"><div class="headin"><a aria-label="トップページに戻る" class="brand" href="index.html"><img alt="花ふぶき一座の桜の家紋" src="assets/IMG_6557.PNG"/><span><strong>宮崎花ふぶき一座</strong><small>MIYAZAKI HANAHUBUKI ICHIZA</small></span></a>
 <button aria-controls="nav" aria-expanded="false" aria-label="メニューを開く" class="menu" id="menu" type="button">☰</button>
-<nav aria-label="メインメニュー" class="nav" id="nav"><a href="index.html#heart">一座の想い</a><a href="index.html#activity">活動の姿</a><a href="index.html#profile">座長について</a><a aria-current="page" href="history.html">歩みと実績</a><a href="index.html#dream">仲間とのご縁</a><a href="index.html#media">つながる</a><a class="navcta" href="#historyContact">出演・お仕事のご相談</a></nav></div></header>
+<nav aria-label="メインメニュー" class="nav" id="nav"><a href="index.html#heart">一座の想い</a><a href="index.html#activity">活動の姿</a><a href="index.html#profile">座長について</a><a aria-current="page" href="history.html">歩みと実績</a><a href="process.html">ご依頼の流れ</a><a href="index.html#dream">仲間とのご縁</a><a href="index.html#media">つながる</a><a class="navcta" href="#historyContact">出演・お仕事のご相談</a></nav></div></header>
 <main>
 <section class="historyHero"><div class="en">THE ART &amp; THE JOURNEY</div><h1><span>笑顔の向こうに、</span><span>磨き続けた芸がある。</span></h1><div class="under"></div><p>一瞬の出会いを笑顔に変えるために。<br/>プロのちんどん芸、司会・ラジオ、教育・地域活動。<br/>宮田若奈が人と人をつなぎ続けてきた歩み。</p></section>
-<section class="historySection"><div class="inner histIntro"><div class="en">OUR ROOTS</div><h2 class="sectionTitle"><span class="titleLine">笑顔のために、</span><span class="titleLine">本物の芸を。</span></h2><p>ちんどんは、まちに音を届け、人々の関心を呼び、広告を伝えてきた仕事です。</p><p>宮田若奈が目指してきたのは、ただ賑やかなだけではない、芸を磨いたプロのちんどん屋。師匠や先輩から学び、ときに厳しい言葉を受けながらも、一人で活動を続け、学びに投資してきました。</p><p class="emphasis">笑顔の背景には、<br/>積み重ねてきた学びがある。</p><p>宮田さんが語るその言葉には、技術と仕事に対する誇りがあります。</p></div><img alt="ちんどん太鼓とともに写る宮田若奈さんの撮影ポートレート" class="histImg" loading="lazy" src="assets/24986.jpg"/></section>
-<section class="historySection alt"><div class="inner histGrid"><div><div class="en">CONTINUING TO LEARN</div><h2><span class="titleLine">学び続けることが、</span><span class="titleLine">プロの矜持。</span></h2><p>衣装や道具、事務所の維持、そして芸を学ぶ機会。一座を続けるためには、舞台に立つ時間のほかにも積み重ねてきたものがあります。</p><p>全国大会への挑戦も、その一つ。宮田さんは約20年にわたって挑戦を重ねてきたと語ります。大会での評価だけでなく、そこで学んだことを持ち帰り、次の舞台に生かしてきました。</p><p>尊敬する芸人の影響を受けて始めた合気道は16年、四段。書道も14年にわたって学び、三段を取得しています。芸の世界にとどまらず、さまざまな学びを積み重ねてきました。</p><p>芸の世界に限らず、学び続ける姿勢が、宮田若奈の仕事を支えています。</p><p>その歩みは、今も続いています。</p></div><img alt="ステージで演奏する花ふぶき一座" loading="lazy" src="assets/24981.jpg"/></div></section>
+<section class="historySection"><div class="inner histIntro"><div class="en">OUR ROOTS</div><h2 class="sectionTitle"><span class="titleLine">笑顔のために、</span><span class="titleLine">本物の芸を。</span></h2><p>ちんどんは、まちに音を届け、人々の関心を呼び、広告を伝えてきた仕事です。</p><p>宮田若奈が目指してきたのは、ただ賑やかなだけではない、芸を磨いたプロのちんどん屋。師匠や先輩から学び、ときに厳しい言葉を受けながらも、一人で活動を続け、学びに投資してきました。</p><p class="emphasis">笑顔の背景には、<br/>積み重ねてきた学びがある。</p><p>宮田さんが語るその言葉には、技術と仕事に対する誇りがあります。</p></div><img alt="ちんどん太鼓とともに写る宮田若奈さんの撮影ポートレート" class="histImg" loading="lazy" src="assets/wakana_p_025.webp"/></section>
+<section class="historySection alt"><div class="inner histGrid"><div><div class="en">CONTINUING TO LEARN</div><h2><span class="titleLine">学び続けることが、</span><span class="titleLine">プロの矜持。</span></h2><p>衣装や道具、事務所の維持、そして芸を学ぶ機会。一座を続けるためには、舞台に立つ時間のほかにも積み重ねてきたものがあります。</p><p>全国大会への挑戦も、その一つ。宮田さんは約20年にわたって挑戦を重ねてきたと語ります。大会での評価だけでなく、そこで学んだことを持ち帰り、次の舞台に生かしてきました。</p><p>尊敬する芸人の影響を受けて始めた合気道は16年、四段。書道も14年にわたって学び、三段を取得しています。芸の世界にとどまらず、さまざまな学びを積み重ねてきました。</p><p>芸の世界に限らず、学び続ける姿勢が、宮田若奈の仕事を支えています。</p><p>その歩みは、今も続いています。</p></div><img alt="ステージで演奏する花ふぶき一座" loading="lazy" src="assets/wakana_p_004.webp"/></div></section>
 <section class="historySection" id="results"><div class="inner"><div class="sectionHead"><div class="en">OUR MILESTONES</div><h2 class="sectionTitle"><span class="titleLine">挑み続けてきた、</span><span class="titleLine">一座の歩み。</span></h2><div class="under"></div><p class="lead">旧公式HPの記録と、ご本人から伺ったお話をもとにした確認用年表です。</p></div>
 <div class="milestones">
 <div class="milestone"><div class="yr">2003</div><div><strong>宮崎県都城市で「花ふぶき一座」を結成</strong><p>地域の人々と向き合いながら、活動を積み重ねてきました。</p></div></div>
@@ -143,18 +179,23 @@ a:focus-visible,button:focus-visible{outline:3px solid #9b2140;outline-offset:4p
 <div class="milestone"><div class="yr">2026</div><div><strong>第60回全国選抜チンドンコンクール ケーブルテレビ賞</strong><p>宮田さんから2026年12月2日にいただいた情報に基づき掲載。旧公式HPに掲載された記録では6位とのことです（正式記録と表記の照合待ち）。</p></div></div>
 </div><div class="verify">このページは宮田さんに確認していただく制作原稿です。2026年の受賞名・旧HP記載の順位、ラジオ出演の現況、延べ参加人数は2026年12月2日のご本人提供情報に基づき追記しました。正式公開前に記録・表記・掲載許可を再確認します。個々の実績・呼称・年次については、正式公開前に本人確認のうえ確定します。「約20年」は宮田さんからいただいた説明に基づいています。</div>
 <div class="sources">参考：<a href="https://www.hanachindon.com/about" rel="noopener noreferrer" target="_blank">旧公式サイト「花ふぶき一座の紹介」</a>／<a href="https://www.hanachindon.com/blog/%EF%BC%90%EF%BC%95%EF%BC%92%EF%BC%96-4" rel="noopener noreferrer" target="_blank">2026年大会についてのブログ</a></div>
-</div></section>
-<section class="historySection alt" id="beyond"><div class="inner"><div class="sectionHead"><div class="en">BEYOND THE STAGE</div><h2 class="sectionTitle"><span class="titleLine">芸の世界を越えて、</span><span class="titleLine">人と人をつなぐ。</span></h2><div class="under"></div><p class="lead">司会、ラジオ、教育、子育て支援、地域活動。<br/>プロのちんどん芸と並行して取り組んできた、もう一つの歩みです。</p></div>
-<div class="beyondPhoto"><img alt="秋の銀杏並木の前に立つ、白い洋装の宮田若奈さん" loading="lazy" src="assets/IMG_6690.JPG"/><p>ちんどんの舞台だけではない、宮田若奈のもう一つの歩み。</p></div>
+</div></section><section aria-labelledby="experience-title" class="v095-experience" id="experience"><div class="v095-content"><div class="en">EXPERIENCE &amp; MEDIA</div><h2 id="experience-title">宣伝・イベント・メディア実績（一部）</h2><p class="v095-note">これまでの主な活動をご紹介します。各項目を押すと詳細が開きます。</p>
+<details><summary>商業施設・企業での出演</summary><ul><li>イオン隼人国分ショッピングセンター、イオンモール都城駅前、イオン都城店、宮交シティー、KTS住宅フェア</li><li>霧島酒造株式会社、株式会社九南、株式会社ケイディ商事、株式会社テラスタ、早川しょうゆみそ株式会社、株式会社大森淡水</li><li>鹿児島銀行岩川支店新年会、天文館お正月イベントなど</li></ul></details>
+<details><summary>地域行事・式典・イベント</summary><ul><li>都農町産業まつり、霧島神宮ほぜ祭り、霧島神宮御田植祭、江平えびす祭り、鴨池日枝神社六月燈</li><li>吉都線100周年記念イベント、みやざき民族芸能祭り、都城島津邸ひなまつり、都城市ボランティアフェスティバル</li><li>各種パーティー、敬老会、記念行事での出演など</li></ul></details>
+<details><summary>学校・福祉施設・講演</summary><ul><li>こども園、高齢者施設、学校行事での演奏・交流</li><li>第一幼児教育短期大学、都城農業高校、宮崎西高附属中学校、都城泉ヶ丘附属中学校などで講演や出演</li></ul></details>
+<details><summary>テレビ・ラジオ・新聞など</summary><ul><li>UMKテレビ宮崎「U-doki」特集（2019年8月17日）、「よかばん」（2020年）</li><li>MRT宮崎放送「わけもん」（2025年10月23日）</li><li>宮崎サンシャインエフエム「宮田若奈のチンドン日和」（2012年2月から約1年半）</li><li>NHKラジオ第1「マイあさ！」内「マイあさだより」で紹介</li><li>宮崎日日新聞「ちんどんほのぼの物語」（宮田さん提供資料では2025年1月〜2026年3月）</li><li>SOO Good FM（87.4MHz）「笑って、笑って、ちんどんドン！」：2027年より毎月第3水曜日17時〜18時の放送が決定（宮田さん提供情報）</li></ul></details>
+<p class="v095-note">出演先・メディアの名称は、ご本人提供資料に基づき掲載しています。実績件数の集計基準日は2026年12月です。</p><a class="v095-link" href="process.html">出演プラン・ご依頼の流れを見る</a></div></section>
+<section class="historySection alt" id="beyond"><div class="inner"><div class="sectionHead"><div class="en">BEYOND THE STAGE</div><h2 class="sectionTitle"><span class="titleLine">芸の世界を越えて、</span><span class="titleLine">人と人をつなぐ。</span></h2><p>「OFFICEわかな」は、企業や主催者とのご相談、企画提案、見積り、出演者の調整を担う窓口です。宮田若奈は、出演者として舞台に立つ一方、企画から当日までの準備にも携わっています。将来は地域で演者を育て、芸を次世代につなぐことも目指しています。</p><div class="under"></div><p class="lead">司会、ラジオ、教育、子育て支援、地域活動。<br/>プロのちんどん芸と並行して取り組んできた、もう一つの歩みです。</p></div>
+<div class="beyondPhoto"><img alt="秋の銀杏並木の前に立つ、白い洋装の宮田若奈さん" loading="lazy" src="assets/wakana_p_028.webp"/><p>ちんどんの舞台だけではない、宮田若奈のもう一つの歩み。</p></div>
 <div class="lifeStories">
 <article class="lifeStory"><div class="en">VOICE &amp; COMMUNICATION</div><h3>声と言葉で、<br/>場をつなぐ。</h3><p>宮田若奈は20代から司会（MC）の仕事に携わってきました。コミュニティFMのパーソナリティとして、関西で約3年間、宮崎市内で約1年半にわたり活動した経験もあります。</p><p>現在は、鹿児島県曽於市のコミュニティFM「SOO Good FM」（87.4MHz）でもパーソナリティとして活動しています（2026年12月2日時点のご本人提供情報）。</p><p>舞台でもマイクの前でも、大切にしてきたのは、その場にいる人と心を通わせることです。</p></article>
 <article class="lifeStory"><div class="en">EDUCATION &amp; CHILDREN</div><h3>子どもと地域に、<br/>寄り添って。</h3><p>兵庫教育大学を卒業し、小学校教諭一種免許状と幼稚園教諭二種免許状を取得。宮崎県の各種審議委員を務め、家庭教育サポートプログラムのトレーナーとして約8年間活動した経験もあります。</p><p>子育てをしながら芸を続け、地域の子どもたちのために自宅の庭に遊び場をつくり、週1回の開放を約8年間ボランティアで続けました。期間中の延べ利用者数は約4,500名とのことです。学校の学級長や部活動の保護者会会長なども経験しています。</p></article>
 <article class="lifeStory"><div class="en">LOCAL AMBASSADOR</div><h3>愛する地域の、<br/>魅力を伝える。</h3><p>「みやこんじょ大使」第一号、「都農町ふるさと大使」、「都農神社広報大使」としても活動していると伺っています。</p><p>芸能の枠を越えて地域を応援し、出会った人々の笑顔につなげていきたい。その思いは、さまざまな活動に通じています。</p></article>
 </div><p class="verify">上記の資格・役職・活動年数は、2026年11月26日に宮田若奈さんからお知らせいただいた内容をもとにした確認用原稿です。正式な名称・期間・掲載可否はご本人と照合後に確定します。</p></div></section>
 <section class="historyCTA"><div class="en">THE NEXT CHAPTER</div><h2><span class="titleLine">ともに学び、</span><span class="titleLine">笑顔をつなぐ未来へ。</span></h2><p>これからは、志をともにする仲間と学び、稽古を重ねながら、プロとして続いていくちんどん屋をつくりたい。お客様も、働く仲間も笑顔でいられる未来を目指して。</p><a class="button" href="index.html#dream">仲間とのご縁について ↗</a><br/><a class="backLink" href="index.html">トップページに戻る</a></section>
-<section class="section contact" id="historyContact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">出演・お仕事のご相談</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝、司会・講演などのお仕事のご相談を承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><div aria-label="お問い合わせ方法を選ぶ" class="contactOptions">
+<section class="section contact" id="historyContact"><div class="inner"><div class="en">CONTACT</div><h2 class="sectionTitle"><span class="titleLine">出演・お仕事のご相談</span></h2><p>花ふぶき一座への出演依頼、イベント・広告宣伝、司会・講演などのお仕事のご相談を承ります。<br/>開催日・場所・ご希望の内容など、決まっている範囲でお知らせください。</p><a class="v095-link" href="process.html">出演プラン・ご依頼の流れを見る</a><div aria-label="お問い合わせ方法を選ぶ" class="contactOptions">
 <article class="contactOption line"><h3>公式LINE</h3><p>出演・お仕事のご相談におすすめです。友だち追加後、メッセージをお送りください。</p><a aria-label="宮崎花ふぶき一座の公式LINEを開く" class="button primary" href="https://line.me/R/ti/p/@847zpexy" rel="noopener noreferrer" target="_blank">公式LINEで相談する ↗</a><span class="contactNote">メッセージは24時間送信可能</span></article>
 <article class="contactOption"><h3>メール</h3><p>日時や企画内容など、文章で詳しく伝えたい方はこちら。</p><span class="contactValue">hanachindon7@gmail.com</span><a aria-label="宮崎花ふぶき一座宛てのメールを作成する" class="button secondary" href="mailto:hanachindon7@gmail.com?subject=%E3%80%90HP%E3%81%8B%E3%82%89%E3%80%91%E5%87%BA%E6%BC%94%E3%83%BB%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談する ↗</a><span class="contactNote">メールは24時間送信可能</span></article>
 <article class="contactOption"><h3>電話</h3><p>お電話でのご相談はこちら。受付時間をご確認ください。</p><span class="contactValue">090-8573-1430</span><a aria-label="宮崎花ふぶき一座へ電話する 090-8573-1430" class="button secondary" href="tel:09085731430">電話で相談する ↗</a><span class="contactNote">受付：月曜日〜金曜日 9:00〜17:00</span></article>
-</div><p class="contactAfter">※ LINE・メールは24時間メッセージを送信できますが、24時間対応ではありません。返信は順次行います。<br/>※ 電話受付時間外は、LINEまたはメールをご利用ください。</p></div></section></main><footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"><p>あなたのそばに、花ふぶき一座。</p><p class="copy">© 宮崎花ふぶき一座 · v0.9.2 デザイン確認用</p></img></footer>
+</div><p class="contactAfter">※ LINE・メールは24時間メッセージを送信できますが、24時間対応ではありません。返信は順次行います。<br/>※ 電話受付時間外は、LINEまたはメールをご利用ください。</p></div></section></main><footer class="foot"><img alt="宮崎花ふぶき一座の文字入りロゴ" loading="lazy" src="assets/LOGO1.png"/><p>あなたのそばに、花ふぶき一座。</p><p class="copy">© 宮崎花ふぶき一座 · v0.9.6 デザイン確認用</p></footer>
 <script>const b=document.getElementById('menu'),n=document.getElementById('nav');b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');b.textContent=open?'×':'☰'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','メニューを開く');b.textContent='☰'}));</script></body></html>
